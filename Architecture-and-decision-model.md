@@ -71,3 +71,11 @@ in `PublicEdge.status.externalQuality`.
 
 External quality is observe-only by default: it cannot withdraw an edge or
 change ranking until an operator intentionally adopts a reviewed policy.
+
+## Reproducible decision-model study
+
+The runtime and research generator import the same pure candidate-scoring
+function. The deterministic [multi-node simulation study](Multi-node-simulation-study)
+crosses three network conditions with three resource levels, enumerates policy
+boundaries and failure masks, and publishes candidate-level evidence without
+contacting a production cluster. See also the [Chinese summary](Multi-node-simulation-study.zh-CN).

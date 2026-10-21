@@ -11,6 +11,8 @@ evidence rather than a static address list.
 - [Installation and configuration](Installation-and-configuration)
 - [Operations and security](Operations-and-security)
 - [Releases and artifact verification](Releases-and-artifact-verification)
+- [Multi-node simulation study](Multi-node-simulation-study)
+- [多节点仿真研究](Multi-node-simulation-study.zh-CN)
 
 For the five-minute introduction, supported artifacts and contribution links,
 start with the [repository README](https://github.com/public-edge/public-edge-manager#readme).
@@ -24,3 +26,7 @@ telemetry storage.
 
 Runtime state belongs to Kubernetes. GitHub contains source, desired changes,
 release evidence and actionable issues—not private topology or bulk telemetry.
+
+The repository is the single source for the reproducible simulation inputs,
+candidate-level CSV and SVG charts. Wiki pages provide a stable summary and
+navigation rather than a second copy of the research dataset.
