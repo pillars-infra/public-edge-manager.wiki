@@ -16,22 +16,22 @@ PublicEdge 的第一个公开研究项目，直接使用生产候选评分函数
 - 本地明确失败且没有合格替代节点时，会失败关闭。
 - 分数相同时按节点 ID 排序，重复计算具有确定性。
 
-![九宫格可用性](https://raw.githubusercontent.com/public-edge/public-edge-manager/main/research/charts/nine-grid-availability.svg)
+![九宫格可用性](https://raw.githubusercontent.com/pillars-infra/public-edge-manager/main/research/charts/nine-grid-availability.svg)
 
 ## 唯一来源
 
-- [中文完整正文](https://github.com/public-edge/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.zh-CN.md)
-- [英文完整正文](https://github.com/public-edge/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.md)
-- [场景定义](https://github.com/public-edge/public-edge-manager/blob/main/research/scenarios.json)
-- [候选级 CSV](https://github.com/public-edge/public-edge-manager/blob/main/research/data/raw-results.csv)
-- [九宫格汇总](https://github.com/public-edge/public-edge-manager/blob/main/research/data/nine-grid-summary.md)
-- [五张 SVG 图](https://github.com/public-edge/public-edge-manager/tree/main/research/charts)
-- [GitHub Project](https://github.com/orgs/public-edge/projects/1)
+- [中文完整正文](https://github.com/pillars-infra/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.zh-CN.md)
+- [英文完整正文](https://github.com/pillars-infra/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.md)
+- [场景定义](https://github.com/pillars-infra/public-edge-manager/blob/main/research/scenarios.json)
+- [候选级 CSV](https://github.com/pillars-infra/public-edge-manager/blob/main/research/data/raw-results.csv)
+- [九宫格汇总](https://github.com/pillars-infra/public-edge-manager/blob/main/research/data/nine-grid-summary.md)
+- [五张 SVG 图](https://github.com/pillars-infra/public-edge-manager/tree/main/research/charts)
+- [GitHub Project](https://github.com/orgs/pillars-infra/projects/1)
 
 ## 复现
 
 ```sh
-git clone https://github.com/public-edge/public-edge-manager.git
+git clone https://github.com/pillars-infra/public-edge-manager.git
 cd public-edge-manager
 python -m pip install --require-hashes -r requirements-research.lock
 PYTHONPATH=src python research/generate.py

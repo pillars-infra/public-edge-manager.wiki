@@ -16,8 +16,8 @@ Start from the public example and replace every example address and domain:
 cp examples/values-example.yaml values-production.yaml
 
 helm install public-edge-manager \
-  oci://ghcr.io/public-edge/charts/public-edge-manager \
-  --version 0.8.3 \
+  oci://ghcr.io/pillars-infra/charts/public-edge-manager \
+  --version 0.8.19 \
   --namespace public-edge-system --create-namespace \
   --values values-production.yaml
 ```

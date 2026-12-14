@@ -62,6 +62,6 @@ remove an authority from election before retiring its listener.
 - OpenSSF Scorecard results are published to GitHub Code Scanning.
 
 Report vulnerabilities through
-[GitHub Security Advisories](https://github.com/public-edge/public-edge-manager/security/advisories/new).
+[GitHub Security Advisories](https://github.com/pillars-infra/public-edge-manager/security/advisories/new).
 Do not place exploit details, credentials or production topology in a public
 issue.

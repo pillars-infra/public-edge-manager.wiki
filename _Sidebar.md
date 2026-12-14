@@ -8,4 +8,4 @@
 - [Multi-node simulation study](Multi-node-simulation-study)
 - [多节点仿真研究](Multi-node-simulation-study.zh-CN)
 
-[Source repository](https://github.com/public-edge/public-edge-manager)
+[Source repository](https://github.com/pillars-infra/public-edge-manager)

@@ -14,8 +14,13 @@ evidence rather than a static address list.
 - [Multi-node simulation study](Multi-node-simulation-study)
 - [多节点仿真研究](Multi-node-simulation-study.zh-CN)
 
+The product site [pbedge.org](https://pbedge.org) publishes these pages as
+crawlable documentation at [pbedge.org/wiki](https://pbedge.org/wiki/) and
+lists community discussions and releases at
+[pbedge.org/community](https://pbedge.org/community/).
+
 For the five-minute introduction, supported artifacts and contribution links,
-start with the [repository README](https://github.com/public-edge/public-edge-manager#readme).
+start with the [repository README](https://github.com/pillars-infra/public-edge-manager#readme).
 
 ## Product boundary
 

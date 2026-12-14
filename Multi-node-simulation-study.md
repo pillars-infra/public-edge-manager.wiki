@@ -19,22 +19,22 @@ Globalping, or sample random traffic.
 - A local explicit failure with no qualified alternative fails closed.
 - Ties use node ID, making repeated evaluation deterministic.
 
-![Nine-grid availability](https://raw.githubusercontent.com/public-edge/public-edge-manager/main/research/charts/nine-grid-availability.svg)
+![Nine-grid availability](https://raw.githubusercontent.com/pillars-infra/public-edge-manager/main/research/charts/nine-grid-availability.svg)
 
 ## Canonical research materials
 
-- [English article](https://github.com/public-edge/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.md)
-- [Chinese article](https://github.com/public-edge/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.zh-CN.md)
-- [Scenario definition](https://github.com/public-edge/public-edge-manager/blob/main/research/scenarios.json)
-- [Candidate-level CSV](https://github.com/public-edge/public-edge-manager/blob/main/research/data/raw-results.csv)
-- [Nine-grid summary](https://github.com/public-edge/public-edge-manager/blob/main/research/data/nine-grid-summary.md)
-- [Five SVG figures](https://github.com/public-edge/public-edge-manager/tree/main/research/charts)
-- [GitHub Project](https://github.com/orgs/public-edge/projects/1)
+- [English article](https://github.com/pillars-infra/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.md)
+- [Chinese article](https://github.com/pillars-infra/public-edge-manager/blob/main/research/MULTI_NODE_SIMULATION.zh-CN.md)
+- [Scenario definition](https://github.com/pillars-infra/public-edge-manager/blob/main/research/scenarios.json)
+- [Candidate-level CSV](https://github.com/pillars-infra/public-edge-manager/blob/main/research/data/raw-results.csv)
+- [Nine-grid summary](https://github.com/pillars-infra/public-edge-manager/blob/main/research/data/nine-grid-summary.md)
+- [Five SVG figures](https://github.com/pillars-infra/public-edge-manager/tree/main/research/charts)
+- [GitHub Project](https://github.com/orgs/pillars-infra/projects/1)
 
 ## Reproduce
 
 ```sh
-git clone https://github.com/public-edge/public-edge-manager.git
+git clone https://github.com/pillars-infra/public-edge-manager.git
 cd public-edge-manager
 python -m pip install --require-hashes -r requirements-research.lock
 PYTHONPATH=src python research/generate.py
